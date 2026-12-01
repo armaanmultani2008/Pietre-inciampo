@@ -21,7 +21,9 @@ $app->get('/', function (Request $request, Response $response) {
     $response->getBody()->write('');
 
     $template = new Engine('../templates', 'tpl');
+    echo $template->render('navbar', []);
     echo $template->render('index', []);
+    echo $template->render('footer', []);
     return $response;
 });
 
