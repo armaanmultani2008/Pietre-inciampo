@@ -20,6 +20,7 @@
             <p>Fonti</p>
             <ul id="footer-source">
                 <li class="nav-item"><a class="nav-link" href="https://www.deportatibrescia.it/deportati-bresciani/">Banca dati sulla deportazione politica e razziale bresciana, 1943-1945</a></li>
+                <li class="nav-item"><a class="nav-link" href="https://it.wikipedia.org/wiki/Pietra_d%27inciampo">Pietra d'Inciampo</a></li>
             </ul>
         </div>
     </nav>

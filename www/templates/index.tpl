@@ -20,8 +20,18 @@
         </header>
     </div>
 
-    <section id="home-presentation">
+    <section id="banca-dati">
+        <h3>Accedi alla Banca dati dei deportati bresciani</h3>
+        <button>Accedi</button>
+    </section>
 
+    <section id="home-presentation">
+        <article id="pietre-inciampo-presentation">
+
+        </article>
+        <article id="sterminio-nazista">
+
+        </article>
     </section>
 
 </body>
