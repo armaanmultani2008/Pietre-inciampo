@@ -16,7 +16,6 @@ $app = AppFactory::create();
 $app->addRoutingMiddleware();
 $app->addErrorMiddleware(APP_ENV === 'development', true, true);
 
-
 $app->get('/', function (Request $request, Response $response) {
     $response->getBody()->write('');
 

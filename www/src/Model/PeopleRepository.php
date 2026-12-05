@@ -1,9 +1,9 @@
 <?php
 
-
+namespace Model;
 class PeopleRepository
 {
-    static function getPeople() : array
+    static function getPeople(): array
     {
         return [
             '1' => [
@@ -19,7 +19,7 @@ class PeopleRepository
                 'tipo_prigioniero' => 'Schutzhäftling',
                 'immagini' => [
                     "ritratto" => [
-                        'src' =>'./img/Pozzi-Pietro-Vittorio/ritratto.jpg',
+                        'src' => './img/Pozzi-Pietro-Vittorio/ritratto.jpg',
                         'descrizione' => 'Pozzi Pietro Vittorio',
                     ],
                     "pietra" => [
@@ -34,7 +34,7 @@ class PeopleRepository
                         'src' => './img/Pozzi-Pietro-Vittorio/cielo.jpg',
                         'descrizione' => 'Cielo abitazione di Pietro Pozzi Vittorio'
                     ]
-                 ],
+                ],
                 'biografia' => 'Pietro Vittorio Pozzi (Brione di Ome (BS) 2 agosto 1892 – Melk (Mauthausen) 11 marzo 1945) di Bernardo e Caterina Guerrini.
                     Risiede a Zanano (fraz. di Sarezzo).
                     Contadino, provvisto di licenza elementare, partecipa alla Grande guerra sia in Italia che in Albania.
@@ -80,7 +80,8 @@ class PeopleRepository
         ];
     }
 
-    static function getPeopleByID(int $id) : array {
+    static function getPeopleByID(int $id): array
+    {
         $persone = self::getPeople();
         return $persone[$id];
     }
