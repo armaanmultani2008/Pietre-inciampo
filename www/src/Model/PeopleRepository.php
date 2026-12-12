@@ -1,6 +1,5 @@
 <?php
 
-
 class PeopleRepository
 {
     static function getPeople() : array
@@ -17,6 +16,15 @@ class PeopleRepository
                 'causa_decesso' => 'insufficienza cardiaca acuta, collasso',
                 'trasporto' => 'Convoglio 111',
                 'tipo_prigioniero' => 'Schutzhäftling',
+                'pietra' => [
+                    'indirizzo' => 'Via Dante Alighieri 150',
+                    'comune' => 'Sarezzo (BS)',
+                    'lat' => 45.666786,
+                    'lng' => 10.193481,
+                    'data_posa' => '11 gennaio 2014',
+                    'iscrizione' => "QUI ABITAVA\nPIETRO VITTORIO\nPOZZI\nNATO 1892\nARRESTATO COME POLITICO\n7.11.1944\nDEPORTATO\nMAUTHAUSEN\nMELK\nASSASSINATO 11.3.1945",
+                    'nota' => 'Allo stesso indirizzo si trovano anche le pietre del figlio Mario e del fratello Rodolfo Luigi.',
+                ],
                 'immagini' => [
                     "ritratto" => [
                         'src' =>'./img/Pozzi-Pietro-Vittorio/ritratto.jpg',
@@ -24,17 +32,17 @@ class PeopleRepository
                     ],
                     "pietra" => [
                         'src' => './img/Pozzi-Pietro-Vittorio/pietra.jpg',
-                        'descrizione' => "Pietra d'inciampo di Pietro Pozzi Vittorio"
+                        'descrizione' => "Pietra d'inciampo di Pietro Vittorio Pozzi"
                     ],
                     "frontale" => [
                         'src' => './img/Pozzi-Pietro-Vittorio/frontale.jpg',
-                        'descrizione' => "Frontale abitazione di Pietro Pozzi Vittorio"
+                        'descrizione' => "Frontale abitazione di Pietro Vittorio Pozzi"
                     ],
                     "cielo" => [
                         'src' => './img/Pozzi-Pietro-Vittorio/cielo.jpg',
-                        'descrizione' => 'Cielo abitazione di Pietro Pozzi Vittorio'
+                        'descrizione' => 'Cielo abitazione di Pietro Vittorio Pozzi'
                     ]
-                 ],
+                ],
                 'biografia' => 'Pietro Vittorio Pozzi (Brione di Ome (BS) 2 agosto 1892 – Melk (Mauthausen) 11 marzo 1945) di Bernardo e Caterina Guerrini.
                     Risiede a Zanano (fraz. di Sarezzo).
                     Contadino, provvisto di licenza elementare, partecipa alla Grande guerra sia in Italia che in Albania.
@@ -53,9 +61,18 @@ class PeopleRepository
                 'luogo_morte' => 'Auschwitz',
                 'data_morte' => date_create('1944-02-26'),
                 'deceduto_lager' => true,
-                'causa_decesso' => ['Probabilmente ucciso in una camera a gas'],
+                'causa_decesso' => 'Probabilmente ucciso in una camera a gas',
                 'trasporto' => 'Convoglio 027',
                 'tipo_prigioniero' => 'Jude',
+                'pietra' => [
+                    'indirizzo' => 'Via San Pietro 24',
+                    'comune' => 'Tignale (BS)',
+                    'lat' => 45.738344,
+                    'lng' => 10.723022,
+                    'data_posa' => '27 gennaio 2020',
+                    'iscrizione' => "QUI FU ARRESTATO\nMAURIZIO BENGHIAT\nNATO 1881\nARRESTATO 31.12.1943\nDEPORTATO 1944\nAUSCHWITZ\nASSASSINATO 26.2.1944",
+                    'nota' => 'La pietra ricorda il luogo dell’arresto, non una casa in cui abitava.',
+                ],
                 'immagini' => [
                     "ritratto" => [],
                     "pietra" => [
@@ -80,8 +97,8 @@ class PeopleRepository
         ];
     }
 
-    static function getPeopleByID(int $id) : array {
+    static function getPeopleByID(int $id) : ?array {
         $persone = self::getPeople();
-        return $persone[$id];
+        return $persone[$id] ?? null;
     }
 }

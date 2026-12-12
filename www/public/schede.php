@@ -1,17 +1,13 @@
 <?php
 
-require '../vendor/autoload.php';
+require __DIR__ . '/../vendor/autoload.php';
 
 use League\Plates\Engine;
 use Model\PeopleRepository;
 
-$template = new Engine('../templates', 'tpl');
+$template = new Engine(__DIR__ . '/../templates', 'tpl');
 
-$persone = PeopleRepository::getPeople();
-
-echo $template->render('schede',
-    [
-        'titolo' => '',
-        'persone' => $persone,
-    ]
-);
+echo $template->render('schede', [
+    'titolo'  => 'Le persone',
+    'persone' => PeopleRepository::getPeople(),
+]);
